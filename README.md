@@ -32,7 +32,7 @@ This repository contains beginner-friendly C programs prepared for the **Program
 | **Department / Year** | DS / First Year |
 | **Division** | F |
 | **Academic Year** | 2026–2027 |
-| **Repository** |  ) |
+| **Repository** |  https://github.com/Adityamagar1132/PPS-Self-Learning) |
 
 ## 🗂️ Assignments
 
