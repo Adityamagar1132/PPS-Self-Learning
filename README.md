@@ -65,14 +65,8 @@ PPS-Self-Learning/
 - **GCC** C compiler (MinGW-w64 is suitable for Windows)
 - A terminal, such as **PowerShell**, **Command Prompt**, or a Linux/macOS shell
 
-### 1. Clone the repository
 
-```bash
-git clone https://github.com/durvankbhalekar574-rgb/PPS-Self-Learning.git
-cd PPS-Self-Learning
-```
-
-### 2. Compile and run
+### 1. Compile and run
 
 Choose one source file and compile it with GCC.
 
